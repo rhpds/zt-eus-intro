@@ -18,6 +18,8 @@ lab:
     
   git_ref:
     production: "prod"
+    development: "dev"  # Optional: defaults to "main" if not specified
+
 
 # DYNAMIC EXTRACTION SOURCES:
 # ===========================
